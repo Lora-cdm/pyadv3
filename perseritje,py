@@ -1,0 +1,13 @@
+fruits = ["apple", "banana", "orange"]
+print(fruits[0])
+
+coordinates = {10,20,30}
+print(coordinates[0])
+
+workers = {
+    "Alice": 25,
+    "Bob": 30,
+    "Charlie": 35
+}
+print(workers["Alice"])
+
